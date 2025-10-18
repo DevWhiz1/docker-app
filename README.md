@@ -27,6 +27,7 @@ Where to change API base for frontend
 
 ![docker-compose architecture](./docker-compose.jpg)
 ![frontend-app](./frontend.png)
+![backend-server](./docker.png)
 ![backend-server](./backend-server.png)
 # Hikmah AI
 
